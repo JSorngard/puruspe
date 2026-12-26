@@ -2,7 +2,7 @@
 // Import from other crates
 // =============================================================================
 // Lambert W functions
-pub use lambert_w::{lambert_w0, lambert_wm1, sp_lambert_w0, sp_lambert_wm1};
+pub use lambert_w::{lambert_w0, lambert_wm1, sp_lambert_w0, sp_lambert_wm1, wright_omega, sp_wright_omega, wright_omegaf};
 use lambert_w::lambert_w as complex_lambert_w;
 
 // Re-export the complex Lambert W function as the version of `lambert_w` from version 2 of the crate takes an error tolerance,
